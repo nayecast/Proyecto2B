@@ -141,6 +141,7 @@ documentación realizadas por el grupo.
 
 10. Cargar el archivo CSV, realizar la limpieza, ejecutar consultas y
     crear gráficos.
+    
     <img width="1600" height="752" alt="WhatsApp Image 2026-07-22 at 10 38 35 PM" src="https://github.com/user-attachments/assets/dc78adbd-3886-46c8-a704-b945effe4656" />
 <img width="1600" height="760" alt="WhatsApp Image 2026-07-22 at 10 38 58 PM" src="https://github.com/user-attachments/assets/ebede13c-0b62-4ba5-b6e6-ae2991575ce7" />
 <img width="1600" height="786" alt="WhatsApp Image 2026-07-22 at 10 39 16 PM" src="https://github.com/user-attachments/assets/41cfab10-b8db-4f8e-885e-27f080b5b112" />
