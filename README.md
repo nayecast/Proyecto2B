@@ -7,6 +7,9 @@
 - Valeria Chuncho
 - Evelyn Riofrio
 
+  **LINK DEL VIDEO**
+  https://utpl-my.sharepoint.com/:v:/g/personal/dvcobos1_utpl_edu_ec/IQCdJy5GImXnSaJMdrEbIFgOAadxXI_9ndj9sjdkclYuFuQ?e=AYsfCa
+
 # **1. Descripción del proyecto**
 El proyecto consistió en implementar un entorno de procesamiento
 distribuido con Apache Spark y Apache Zeppelin para analizar el archivo
