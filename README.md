@@ -107,16 +107,19 @@ documentación realizadas por el grupo.
 5.  Crear y editar /opt/spark/conf/spark-env.sh para establecer la
     configuración de red necesaria.
 
-7.  Iniciar el Master en la computadora de Danny y usar la dirección
+6.  Iniciar el Master en la computadora de Danny y usar la dirección
     spark://192.168.100.98:7077.
 
-
+    Master
+    <img width="1600" height="909" alt="WhatsApp Image 2026-07-22 at 10 39 42 PM" src="https://github.com/user-attachments/assets/9f1a9a3c-dfbe-498e-92e3-7cd2e66a29aa" />
+    
     <img width="624" height="533" alt="image" src="https://github.com/user-attachments/assets/7cabdce0-3c8e-4401-9868-79e946c759b3" />
+    
+    <img width="975" height="226" alt="image" src="https://github.com/user-attachments/assets/3f14ee4e-5430-4526-8177-4483c7693262" />
 
-<img width="975" height="226" alt="image" src="https://github.com/user-attachments/assets/3f14ee4e-5430-4526-8177-4483c7693262" />
 
+7.  Iniciar cada Worker con start-worker.sh spark://192.168.100.98:7077.
 
-9.  Iniciar cada Worker con start-worker.sh spark://192.168.100.98:7077.
     COMPUTADORA Nayeli
 
     <img width="975" height="407" alt="image" src="https://github.com/user-attachments/assets/cf45c724-d1c1-417f-9f28-e2baddefa7d0" />
@@ -126,17 +129,23 @@ documentación realizadas por el grupo.
     <img width="668" height="323" alt="image" src="https://github.com/user-attachments/assets/07060179-4b75-4f23-905e-bcff6ed7625e" />
 
 
-11.  Configurar el intérprete de Zeppelin para utilizar el Master del
+8.  Configurar el intérprete de Zeppelin para utilizar el Master del
     clúster.
 
-12.  Ejecutar una prueba básica con sc.parallelize(1 to 100).count() y
+
+9.  Ejecutar una prueba básica con sc.parallelize(1 to 100).count() y
     verificar que el resultado sea 100.
 
 <img width="661" height="304" alt="image" src="https://github.com/user-attachments/assets/4f9523be-482b-46f2-af07-abd7cdb635b9" />
 
 
-13. Cargar el archivo CSV, realizar la limpieza, ejecutar consultas y
+10. Cargar el archivo CSV, realizar la limpieza, ejecutar consultas y
     crear gráficos.
+    <img width="1600" height="752" alt="WhatsApp Image 2026-07-22 at 10 38 35 PM" src="https://github.com/user-attachments/assets/dc78adbd-3886-46c8-a704-b945effe4656" />
+<img width="1600" height="760" alt="WhatsApp Image 2026-07-22 at 10 38 58 PM" src="https://github.com/user-attachments/assets/ebede13c-0b62-4ba5-b6e6-ae2991575ce7" />
+<img width="1600" height="786" alt="WhatsApp Image 2026-07-22 at 10 39 16 PM" src="https://github.com/user-attachments/assets/41cfab10-b8db-4f8e-885e-27f080b5b112" />
+
+
 
 
 # **6. Problemas encontrados y soluciones aplicadas**
